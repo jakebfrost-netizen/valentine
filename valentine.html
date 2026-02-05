@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Valentine's Proposal</title>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<body style="text-align:center; background-color:#ffe6eb; font-family:Arial;">
+
+<h1> Will you be my Valentine? </h1>
+
+<img src="cat.gif" width="300">
+
+<br><br>
+
+<button onclick="yes()"> Yes!!</button>
+<button onclick="no()"> No I hate you</button>
+
+<p id="answer"></p>
+
+<script>
+ function yes () { 
+      document.getElementById("answer").innerHTML = 
+	"YIPPEEEEEEEEEE I LOVE YOU";
+
+}
+
+
+ function no () { 
+      document.getElementById("answer").innerHTML = 
+	"so you hate me and want me to die in a fire";
+}
+
+</script>
+</body>
